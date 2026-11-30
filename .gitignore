@@ -12,3 +12,7 @@ signing-*.key
 *.test
 *.out
 coverage.*
+
+# Plaintext Cat network documents carry the relay shared secret.
+# Only the encrypted+signed servers-v*.json is published.
+servers-v3.plain.json
